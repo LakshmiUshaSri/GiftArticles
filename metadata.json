@@ -1,0 +1,6 @@
+{
+  "name": "Wrap & Wonder",
+  "description": "Boutique online gift articles and personalized gifting storefront with curated hampers, custom engraving, and same-day delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
